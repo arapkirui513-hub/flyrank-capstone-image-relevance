@@ -16,7 +16,7 @@ The system combines structured vision metadata, semantic embeddings, cosine-simi
 | The validation guard raises precision | Retrieval Precision@10 60.00% → Guarded Precision 66.67% on 12 posts and 120 candidates ([Section 14](#14-v2-evaluation)) | Local evaluation, small set |
 | Known weak spot | Patient monitors: 20.00% Precision@10, 28.57% guarded; recall not measured ([Section 18](#18-limitations)) | Documented limitation |
 | Build and evaluation record | [`EVIDENCE.md`](./EVIDENCE.md), [`BUILDLOG.md`](./BUILDLOG.md) | Repository evidence |
-| Write-up | [Case study on kevin-kirui.vercel.app](https://kevin-kirui.vercel.app/work/ai-image-content-matching) | Portfolio |
+| Write-up | [Case study on kevinkirui.engineer](https://kevinkirui.engineer/work/ai-image-content-matching) | Portfolio |
 
 Not claimed: production deployment, clinical use, or accuracy beyond the 43-image corpus. Accepted suggestions are recommendations: a person approves or rejects each one through the review endpoints ([Section 16](#16-end-to-end-example), [Section 19](#19-safety-boundary)).
 
